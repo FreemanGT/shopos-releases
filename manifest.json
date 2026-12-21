@@ -10,13 +10,13 @@
     "sha256": "0518bae9fdc801b12f1ced0ebb620f3e3435e0a9a8c63f8275ebb889fd7f3804"
   },
   "shopos-core": {
-    "version": "3.31.4",
-    "package": "https://github.com/FreemanGT/shopos-releases/releases/download/core-3.31.4/shopos-core-3.31.4.zip",
-    "released": "2026-12-16",
+    "version": "3.32.0",
+    "package": "https://github.com/FreemanGT/shopos-releases/releases/download/core-3.32.0/shopos-core-3.32.0.zip",
+    "released": "2026-12-22",
     "requires": "6.0",
     "tested": "6.8",
     "requires_php": "8.0",
-    "changelog_url": "https://github.com/FreemanGT/shopos-releases/releases/tag/core-3.31.4",
-    "sha256": "8037d931faaa261bc5360fe3af9db0620fe451c778455f09aa5f0b1767685416"
+    "changelog_url": "https://github.com/FreemanGT/shopos-releases/releases/tag/core-3.32.0",
+    "sha256": "db30dbb7f3414ea5acb91be5365f3a423b7debda131abba4e3198d5edeff686b"
   }
 }
